@@ -79,7 +79,7 @@ export default function CurrencyConverter() {
       const apis = [
         `https://api.frankfurter.app/latest?from=${fromCurrency}`,
         `https://api.exchangerate-api.com/v4/latest/${fromCurrency}`,
-        `https://api.exchangerate.host/latest?base=${fromCurrency}`,
+        `https://allratestoday.com/api/compat/exchangerate-host/latest?base=${fromCurrency}`,
       ];
 
       let success = false;
@@ -142,7 +142,7 @@ export default function CurrencyConverter() {
         const apis = [
           `https://api.frankfurter.app/latest?from=${fromCurrency}`,
           `https://api.exchangerate-api.com/v4/latest/${fromCurrency}`,
-          `https://api.exchangerate.host/latest?base=${fromCurrency}`,
+          `https://allratestoday.com/api/compat/exchangerate-host/latest?base=${fromCurrency}`,
         ];
 
         let success = false;
